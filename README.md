@@ -636,6 +636,7 @@ This repository contains a categorized list of Windows applications.
 
 ## Others
 
+- [Klakk](https://tryklakk.com/en/windows/) - Plays optional mechanical-style keyboard sounds as you type in Windows apps, with adjustable volume and a three-day trial before a one-time purchase.
 - [Zoom](https://zoom.us/) - Video conferencing tool for meetings, webinars, and more.
 - [Slack](https://slack.com/) - Messaging app for teams and workplaces.
 - [Notion](https://www.notion.so/) - An all-in-one workspace for notes, tasks, and wikis.
